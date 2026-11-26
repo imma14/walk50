@@ -8,7 +8,6 @@ Le but est d'atteindre la fin du jeu (50 pas) en un minimum de tentatives.
 
 Développé en react.
 
-Démo sur https://thomas-lallier.fr/walk50
 
 ![Image 1](https://i.goopics.net/5N97y.png)
 ![Image 2](https://i.goopics.net/L2A7L.png)
